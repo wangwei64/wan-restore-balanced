@@ -1,0 +1,73 @@
+{
+  "core": {
+    "restore_fast/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "restore_fast/config.py": "b237aa29f1c3b28c70f0525b134d35c909a2d9f4082f36b81324415fc6445676",
+    "restore_fast/doctor.py": "9d1766e34802ef1580a180e2c39fe54c54d1e407deb72214faa645853d55ed8e",
+    "restore_fast/integrator.py": "12f0239c0d6464b08194f624076561ed275631562e95fbaaaa0bc69c1e802d60",
+    "restore_fast/kernels/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "restore_fast/kernels/arithmetic.py": "81d340f8928015f4af9944b6960bd800e677c4d85f9f9f202ca470bb55f320d0",
+    "restore_fast/kernels/context.py": "7209fc1b0fe912bf8cbc7ebfa6b8a673409fd521dbbff907dbe104219416eeb4",
+    "restore_fast/kernels/packed_context.py": "2186455618930ea727c84c6f0853ca5f19da078b6236c0a34b5bf31903fd1b14",
+    "restore_fast/kernels/selected.py": "c5802342dd850f2c80325fb11ba512e047a68af20ff4272d81ce943a00172eef",
+    "restore_fast/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "restore_fast/models/blocks.py": "d589e34b476c1a1b926956b1734a4bc78e14127bd1b8bb319a2c8e282d008d9f",
+    "restore_fast/models/restorer.py": "d0248122378624c5123aa6c98fa58c85b22680a40800dbeee2ee9179b7c4178f",
+    "restore_fast/pipeline.py": "9dc42554f38b8d0637f05a3c93e27e4cdb7a30acb496b1de1057532c277ebc08",
+    "restore_fast/refresh.py": "30779b8b7db9c387e20af5250cd31f244bbdeaf2517d9302ec39ca7686feaa49",
+    "restore_fast/routing.py": "5907e35a1a32288313b302d6a27f2c72e6c77eafd06cd57ca4992922ae9fe2b6",
+    "restore_fast/subject.py": "66b15621019d003151245f307f9edc1a6fb4127d8a543f0c62cc36172a17e5d2",
+    "restore_fast/video.py": "a6acceba3bc8e7550544771cc504ee9e3c56defd3d77cfc05613e25c07b1fd19",
+    "restore_fast/wan/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "restore_fast/wan/adapter.py": "0894ff230bd0e833656a00236854dca588906bf711b728550eed0722dee2b0eb",
+    "restore_fast/wan/controller.py": "af2e4ae278dbbbd36ef78f8431d5eea235d5ad6c2044c92d02f11ecf6d54f933"
+  },
+  "native_adapter": "b317bd275245a7a8130f15105d9d29328905a322523281bef89e800420173bd5",
+  "training": {
+    "features": {
+      "best_epoch": 6,
+      "epochs": 6,
+      "steps": 3000,
+      "best_score": 0.17475817799568177,
+      "sha256": "a915804949b8f49a705e269894a85fdaaa25fc1ea62e2953214cb48f678f0e4f"
+    },
+    "subject": {
+      "best_epoch": 14,
+      "epochs": 16,
+      "steps": 2208,
+      "best_score": -0.493426114320755,
+      "sha256": "e34cc96e6cf09339a8379182edc08b5bd572b2c2a53f8ec887084f8c3b290c26",
+      "last_epoch_sha": "e21539d8c9908df5e84a33d15046aefd41d4ec1f8c576ae03f1803dff762f8b0",
+      "source_epoch": 3
+    },
+    "restorer": {
+      "best_epoch": 18,
+      "epochs": 24,
+      "steps": 12000,
+      "best_score": 0.06852510462510206,
+      "sha256": "dd81840c0d604332a8ce4b3eba2771fb5e6eadfd90ca32020f59aa540bb03b98",
+      "last_epoch_sha": "adef54b244c614a9548b8b0a49323364ac8b0155e352cefe30d86af5b847d43c",
+      "source_epoch": 6
+    }
+  },
+  "screening": {
+    "selected_counts": {
+      "train": 500,
+      "val": 50,
+      "test": 50
+    },
+    "selected_groups": 240,
+    "selection_sha": {
+      "train": "753b216d60e3f95553a6d459c724f4f7677331ea005f32b50d1883a9606b1f89",
+      "val": "b7de834a1056f3530d068b0c1c1d0cc291a89acd10182c9988ed8059e8e8c008",
+      "test": "192fff50a0d3d2de8cf270a0e7651d59fb925e3f97bf45ddc27e33729661d7a0"
+    },
+    "reference_rows": 946,
+    "reference_raw_prompts": 944,
+    "vbench_sha": "5dd2de80ee43cda750b2b72ea7023657c0b90d3702041c7e4608c65dbe50dccd",
+    "matched_full_prompts": 0,
+    "shared_four_word_sequences": 0,
+    "checks": "English alphanumeric tokens with NFKC and case folding. Metadata only for the test split.",
+    "limitations": "Benchmark text used for negative screening. Cannot rule out semantic overlap or pretraining exposure."
+  },
+  "source_calibration": "5fb75bd971fa7fe04ef10e85b04b700ce4aca29f251950a597d186ebab95a177"
+}

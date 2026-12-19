@@ -1,0 +1,212 @@
+{
+  "predicted_error_knots": [
+    0.0,
+    0.005359610542654991,
+    0.007677320856601,
+    0.009305066429078579,
+    0.011456209234893322,
+    0.013955202884972095,
+    0.016760755330324173,
+    0.0199012141674757,
+    0.023471780121326447,
+    0.027545595541596413,
+    0.03187129646539688,
+    0.03609125688672066,
+    0.040513090789318085,
+    0.045597758144140244,
+    0.05161445215344429,
+    0.05850736424326897,
+    0.06600674241781235,
+    0.07434070110321045,
+    0.08448145538568497,
+    0.09969263523817062,
+    0.1261337399482727,
+    1.0
+  ],
+  "calibrated_error": [
+    0.0,
+    0.004488890524953604,
+    0.006621749140322208,
+    0.008777881972491741,
+    0.012077373452484608,
+    0.014277119189500809,
+    0.017980780452489853,
+    0.021796977147459984,
+    0.026693670079112053,
+    0.032758928835392,
+    0.0383215993642807,
+    0.043090954422950745,
+    0.04761240631341934,
+    0.053695421665906906,
+    0.06084737926721573,
+    0.06820923835039139,
+    0.07594609260559082,
+    0.0838116928935051,
+    0.09417617321014404,
+    0.10844932496547699,
+    0.1386820375919342,
+    1.0
+  ],
+  "weights": [
+    41054,
+    41187,
+    40857,
+    40529,
+    41919,
+    41253,
+    41197,
+    41446,
+    41153,
+    41054,
+    40751,
+    41523,
+    40884,
+    40552,
+    41669,
+    41776,
+    41164,
+    40912,
+    41060,
+    41740
+  ],
+  "before_mae": 0.01749548688530922,
+  "after_in_sample_mae": 0.018080343044493675,
+  "method": "20 quantile bins, isotonic local RGB MAE, full-frame FP32 VAE aligned 1+10x4",
+  "calibration_pairs": [
+    {
+      "id": "ip1-interaction-22-2",
+      "seed": 1191429868,
+      "group": "interaction-22",
+      "split": "val",
+      "predicted_rgb_mae_mean": 0.0650598555803299,
+      "actual_rgb_mae_mean": 0.07170724868774414
+    },
+    {
+      "id": "ip1-people-31-4",
+      "seed": 1763252620,
+      "group": "people-31",
+      "split": "val",
+      "predicted_rgb_mae_mean": 0.039581794291734695,
+      "actual_rgb_mae_mean": 0.0418412983417511
+    },
+    {
+      "id": "ip1-stylized-21-4",
+      "seed": 257949011,
+      "group": "stylized-21",
+      "split": "val",
+      "predicted_rgb_mae_mean": 0.04239440709352493,
+      "actual_rgb_mae_mean": 0.052770864218473434
+    },
+    {
+      "id": "ip1-everyday-21-5",
+      "seed": 911889547,
+      "group": "everyday-21",
+      "split": "val",
+      "predicted_rgb_mae_mean": 0.023057308048009872,
+      "actual_rgb_mae_mean": 0.021085727959871292
+    },
+    {
+      "id": "ip1-animals-22-1",
+      "seed": 80582384,
+      "group": "animals-22",
+      "split": "val",
+      "predicted_rgb_mae_mean": 0.042282212525606155,
+      "actual_rgb_mae_mean": 0.053864941000938416
+    },
+    {
+      "id": "ip1-textures-21-2",
+      "seed": 349213018,
+      "group": "textures-21",
+      "split": "val",
+      "predicted_rgb_mae_mean": 0.03707681968808174,
+      "actual_rgb_mae_mean": 0.04047022759914398
+    },
+    {
+      "id": "ip1-abstract-11-1",
+      "seed": 1087760192,
+      "group": "abstract-11",
+      "split": "val",
+      "predicted_rgb_mae_mean": 0.056017789989709854,
+      "actual_rgb_mae_mean": 0.07153304666280746
+    },
+    {
+      "id": "ip1-architecture-22-1",
+      "seed": 1197624301,
+      "group": "architecture-22",
+      "split": "val",
+      "predicted_rgb_mae_mean": 0.044354941695928574,
+      "actual_rgb_mae_mean": 0.048008814454078674
+    },
+    {
+      "id": "ip1-animals-21-5",
+      "seed": 196642598,
+      "group": "animals-21",
+      "split": "val",
+      "predicted_rgb_mae_mean": 0.05913817137479782,
+      "actual_rgb_mae_mean": 0.066783107817173
+    },
+    {
+      "id": "ip1-landscapes-22-2",
+      "seed": 1476175357,
+      "group": "landscapes-22",
+      "split": "val",
+      "predicted_rgb_mae_mean": 0.030967896804213524,
+      "actual_rgb_mae_mean": 0.027675822377204895
+    },
+    {
+      "id": "ip1-people-33-2",
+      "seed": 1168619526,
+      "group": "people-33",
+      "split": "val",
+      "predicted_rgb_mae_mean": 0.04887169972062111,
+      "actual_rgb_mae_mean": 0.054829321801662445
+    },
+    {
+      "id": "ip1-transport-22-2",
+      "seed": 1048014155,
+      "group": "transport-22",
+      "split": "val",
+      "predicted_rgb_mae_mean": 0.02215619944036007,
+      "actual_rgb_mae_mean": 0.025278503075242043
+    }
+  ],
+  "calibration_prompt_ids": [
+    "ip1-interaction-22-2",
+    "ip1-people-31-4",
+    "ip1-stylized-21-4",
+    "ip1-everyday-21-5",
+    "ip1-animals-22-1",
+    "ip1-textures-21-2",
+    "ip1-abstract-11-1",
+    "ip1-architecture-22-1",
+    "ip1-animals-21-5",
+    "ip1-landscapes-22-2",
+    "ip1-people-33-2",
+    "ip1-transport-22-2"
+  ],
+  "validation_offsets": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    21,
+    22,
+    24,
+    25,
+    28,
+    31
+  ],
+  "restorer_checkpoint": "weights/restorer.safetensors",
+  "restorer_checkpoint_sha256": "dd81840c0d604332a8ce4b3eba2771fb5e6eadfd90ca32020f59aa540bb03b98",
+  "model_sha256": {
+    "features": "a915804949b8f49a705e269894a85fdaaa25fc1ea62e2953214cb48f678f0e4f",
+    "subject": "e34cc96e6cf09339a8379182edc08b5bd572b2c2a53f8ec887084f8c3b290c26",
+    "restorer": "dd81840c0d604332a8ce4b3eba2771fb5e6eadfd90ca32020f59aa540bb03b98"
+  },
+  "report_cases_excluded": true,
+  "selection_rgb_cases_excluded": true,
+  "source": "independent_prompts_v1 val, also used for auxiliary validation",
+  "duration_s": 70.94599175453186
+}

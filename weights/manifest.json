@@ -1,0 +1,46 @@
+{
+  "tag": "wan-balanced-independent-v1-20261219",
+  "repository": "wangwei64/wan-restore-balanced",
+  "asset": "wan-independent-weights.zip",
+  "sha256": "d0c8e690720668b48d1f7bffd2faf851c29f4889340400da3b78656453346dd0",
+  "files": [
+    {
+      "file": "calibration.json",
+      "sha256": "305ac4bc720a61f5666ac38c053241ddb42c4b3fbf9118f98105d0223159fae4",
+      "bytes": 5359
+    },
+    {
+      "file": "features.json",
+      "sha256": "83eeb21b3e6250eefae45ed1ead3026b3393fff16015b3e4371d398ae9e8e2c7",
+      "bytes": 32
+    },
+    {
+      "file": "features.safetensors",
+      "sha256": "a915804949b8f49a705e269894a85fdaaa25fc1ea62e2953214cb48f678f0e4f",
+      "bytes": 389444,
+      "tensors": 86
+    },
+    {
+      "file": "restorer.json",
+      "sha256": "65f6cfaa9284ac029c2322097060649bfc9358f7bcb59197bae3ed4fa95417c7",
+      "bytes": 576
+    },
+    {
+      "file": "restorer.safetensors",
+      "sha256": "dd81840c0d604332a8ce4b3eba2771fb5e6eadfd90ca32020f59aa540bb03b98",
+      "bytes": 291738636,
+      "tensors": 878
+    },
+    {
+      "file": "subject.json",
+      "sha256": "8f705069105186054ce717e2dfd4af7b05d765cd3a93f3728a50b7b8dc54d0d2",
+      "bytes": 32
+    },
+    {
+      "file": "subject.safetensors",
+      "sha256": "e34cc96e6cf09339a8379182edc08b5bd572b2c2a53f8ec887084f8c3b290c26",
+      "bytes": 361108,
+      "tensors": 86
+    }
+  ]
+}

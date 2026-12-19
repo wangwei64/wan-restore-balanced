@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/Vchitect/VBench",
+  "commit": "fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490",
+  "official_records": 946,
+  "official_unique_prompts": 944,
+  "file": {
+    "source": "vbench/VBench_full_info.json",
+    "sha256": "5dd2de80ee43cda750b2b72ea7023657c0b90d3702041c7e4608c65dbe50dccd"
+  }
+}

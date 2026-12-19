@@ -1,0 +1,20 @@
+{
+  "native": {
+    "method": "native"
+  },
+  "low": {
+    "method": "ours",
+    "beta": 0.1,
+    "controller_overrides": {}
+  },
+  "mid": {
+    "method": "ours",
+    "beta": 1.0,
+    "controller_overrides": {}
+  },
+  "high": {
+    "method": "ours",
+    "beta": 2.0,
+    "controller_overrides": {}
+  }
+}
